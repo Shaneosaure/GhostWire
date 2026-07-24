@@ -29,13 +29,13 @@ secrecy  = "0.10"
 zeroize  = { version = "1", features = ["zeroize_derive"] }
 
 # --- Cryptographie ---
-age                  = { version = "0.11", default-features = false, features = ["armor"] }
-age-core             = "0.11"
+age                  = { version = "0.12", default-features = false, features = ["armor"] }
+age-core             = "0.12"
 yubikey              = { version = "0.8", features = ["untested"] }
 sha2                 = "0.10"
 hkdf                 = "0.12"
-chacha20poly1305     = "0.10"
-p256                 = { version = "0.13", features = ["ecdh"] }
+chacha20poly1305     = "0.11"
+p256                 = { version = "0.14", features = ["ecdh"] }
 x25519-dalek         = { version = "2", features = ["static_secrets"] }
 
 # --- Async / IPC / sérialisation ---
@@ -68,8 +68,8 @@ winapi = { version = "0.3", features = ["winerror", "winsock2", "ws2def"] }
 
 # --- UI ---
 tray-icon = "0.19"
-eframe = { version = "0.34", default-features = false, features = ["default_fonts", "glow"] }
-egui      = "0.34"
+eframe = { version = "0.35", default-features = false, features = ["default_fonts", "glow"] }
+egui      = "0.35"
 
 [profile.release]
 lto              = "thin"
